@@ -10,7 +10,7 @@ $use_auth = true;
 
 $auth_users = array(
 
-    'admin' => '$2y$10$D2f7kTvhduQK6V1LDYUhOOzgfHyPJ.dL/rXdjGlgkOm0v1Cf7WhJy',
+    'admin' => '$2y$10$7ZWzoMKJfjKd3ssKtWjeTuc9CT0x7tQ7ZhJJrsA.s5loIgtQ1RUQO',
 
 );
 
